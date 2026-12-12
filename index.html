@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Suchak Patel – Independent Journalist</title>
 <script src="./support.js"></script>
 </head>
@@ -58,6 +59,7 @@ body{margin:0}
 .ic{flex:none;width:48px;height:48px;border-radius:12px;background:#F2A07F;color:#15171C;display:flex;align-items:center;justify-content:center}
 .ct small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#B9B5AB;font-weight:600;margin-bottom:2px}
 .ct .v{display:block;font-size:16px;font-weight:500;overflow-wrap:break-word}.wide{grid-column:1/-1}
+
 @media(max-width:640px){
 .wrap{padding-left:20px;padding-right:20px}
 .sec{padding-top:52px;padding-bottom:52px}
@@ -78,14 +80,105 @@ body{margin:0}
 .upsc .big{font-size:40px}
 .ct{padding:16px}
 }
+
 .chip{display:inline-block;background:#F1ECE1;border-radius:999px;padding:8px 18px;margin:0 8px 10px 0;font-size:15px;font-weight:500}
 a{color:inherit}
+
+/* Responsive improvements */
+.menu-toggle{
+    display:none;
+    border:1px solid #D8D2C7;
+    background:#FAF8F3;
+    color:#15171C;
+    border-radius:10px;
+    width:44px;
+    height:44px;
+    padding:10px;
+    cursor:pointer;
+}
+.menu-toggle span{
+    display:block;
+    height:2px;
+    width:100%;
+    background:currentColor;
+    margin:5px 0;
+    border-radius:2px;
+}
+.nav a{display:inline-block;padding:8px 0}
+img,svg{max-width:100%}
+.pg{overflow-wrap:anywhere}
+.btn{text-align:center}
+
+@media(max-width:640px){
+.wrap{padding-left:18px!important;padding-right:18px!important}
+.sec{padding-top:48px;padding-bottom:48px}
+.menu-toggle{display:block;margin-left:auto}
+.nav{
+    display:none;
+    width:100%;
+    margin-top:8px;
+    padding:10px 0 4px;
+    border-top:1px solid #E3DED3;
+    flex-direction:column;
+    gap:2px;
+}
+.nav.open{display:flex}
+.nav a{
+    margin:0;
+    padding:12px 4px;
+    border-bottom:1px solid #E3DED3;
+    font-size:14px;
+}
+.hero-mobile,.wrap.grid{min-width:0}
+h1.serif{
+    font-size:clamp(48px,14vw,76px)!important;
+    letter-spacing:-.04em!important;
+    line-height:1.04!important;
+}
+.pg section[style*="padding-top:72px"]{
+    padding-top:48px!important;
+    padding-bottom:56px!important;
+}
+.pg section[style*="padding-top:72px"] p:not(.eyebrow){
+    font-size:17px!important;
+    line-height:1.65;
+}
+.h2{font-size:clamp(26px,7vw,34px);line-height:1.15}
+.stat{font-size:39px}
+.fel{grid-template-columns:1fr;gap:10px}
+.fel>div:first-child{display:flex;align-items:center;gap:12px}
+.num{font-size:28px}
+.tag{margin-top:0}
+.ecard{padding:20px}
+.upsc{padding:20px}
+#contact{padding:58px 0!important}
+#contact .h2{font-size:clamp(30px,8vw,40px)!important}
+.ctg{grid-template-columns:1fr;min-width:0}
+.ct,.ct.wide{grid-column:auto;min-width:0}
+.ct .v{font-size:14px;overflow-wrap:anywhere}
+.btn{min-height:44px;padding:12px 18px}
+}
+
+@media(max-width:380px){
+.wrap{padding-left:15px!important;padding-right:15px!important}
+.stat{font-size:34px}
+.card,.ecard{padding:17px}
+}
 </style>
 </helmet>
+
 <div class="pg" style="--accent:{{accent}}">
 
 <div class="wrap" style="display:flex;justify-content:flex-end;align-items:center;padding-top:26px;padding-bottom:26px;flex-wrap:wrap;gap:12px">
-<nav class="nav"><a href="#work">Published</a><a href="#honors">Honors</a><a href="#method">Method</a><a href="#contact">Contact</a></nav>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation menu">
+<span></span><span></span><span></span>
+</button>
+<nav class="nav" id="site-nav">
+<a href="#work">Published</a>
+<a href="#honors">Honors</a>
+<a href="#method">Method</a>
+<a href="#contact">Contact</a>
+</nav>
 </div>
 
 <section class="wrap" style="padding-top:72px;padding-bottom:88px">
@@ -106,10 +199,9 @@ a{color:inherit}
 </div>
 </section>
 
-
 <section class="wrap sec" id="work" style="border-top:none">
 <p class="eyebrow">Published work</p>
-<h2 class="h2">Bylines across 14 newsrooms.</h2>
+<h2 class="h2">Bylines across newsrooms.</h2>
 <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
 <a class="card lnk" href="https://www.theguardian.com/global-development/article/2024/aug/19/televisions-fridges-and-water-pumps-why-solar-power-means-a-brighter-future-for-gujarats-salt-farmers" target="_blank" rel="noopener"><b>The Guardian</b><p class="m">Climate, environment &amp; public accountability</p><span class="go">Read my work &#8599;</span></a>
 <a class="card lnk" href="https://www.aljazeera.com/author/suchak-patel" target="_blank" rel="noopener"><b>Al Jazeera</b><p class="m">South Asia policy, governance &amp; human rights</p><span class="go">Read my work &#8599;</span></a>
@@ -203,6 +295,7 @@ a{color:inherit}
 
 </div>
 </x-dc>
+
 <script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#C0391B"},"$preview":{"width":1360,"height":2700}}'>
 class Component extends DCLogic {
 renderVals() {
@@ -210,5 +303,28 @@ return { accent: this.props.accent ?? '#C0391B' };
 }
 }
 </script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('#site-nav');
+    if (!toggle || !nav) return;
+
+    toggle.addEventListener('click', function () {
+        const isOpen = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', String(isOpen));
+        toggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+    });
+
+    nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+            nav.classList.remove('open');
+            toggle.setAttribute('aria-expanded', 'false');
+            toggle.setAttribute('aria-label', 'Open navigation menu');
+        });
+    });
+});
+</script>
+
 </body>
 </html>
