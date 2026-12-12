@@ -2,185 +2,213 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Suchak Patel – Independent Journalist &amp; Researcher</title>
-<meta name="description" content="Suchak Patel is an independent journalist and researcher based in Ahmedabad, Gujarat, covering public policy, environment, climate and governance.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@600;700&display=swap" rel="stylesheet">
-<style>
-:root{--paper:#F5F1E8;--ink:#1A1A1A;--red:#B3261E;--mut:#5B574F;--soft:#bdb7a8}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:'Source Serif 4',Georgia,serif;font-size:18px;line-height:1.6}
-a{color:inherit}.page{max-width:1180px;margin:0 auto;padding:0 28px 56px}
-.strip{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:600 12px/1.2 Inter,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:18px 0 10px;border-bottom:1px solid var(--ink)}
-.mast{text-align:center;padding:28px 0 20px;border-bottom:4px double var(--ink)}
-.mast h1{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:clamp(52px,11.5vw,148px);line-height:.95;margin:0;letter-spacing:-.02em}
-.mast p{margin:14px 0 0;font-style:italic;font-size:21px;color:var(--mut)}
-.nav{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 26px;padding:13px 0;border-bottom:1px solid var(--ink);font:600 12px Inter,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
-.nav a{text-decoration:none}.nav a:hover{color:var(--red)}
-.lead{display:grid;grid-template-columns:2fr 1fr;gap:44px;padding:38px 0;border-bottom:1px solid var(--ink)}
-.kick{font:700 12px Inter,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin:0 0 10px}
-.lead h2{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:clamp(30px,4vw,46px);line-height:1.12;margin:0 0 18px}
-.lead .body{margin:0;font-size:19px}
-.lead .body::first-letter{float:left;font:900 80px/.8 'Playfair Display',Georgia,serif;padding:8px 12px 0 0;color:var(--red)}
-.glance{border:1px solid var(--ink);padding:6px 22px}
-.glance div{padding:14px 0;border-bottom:1px solid var(--soft)}.glance div:last-child{border:0}
-.glance b{display:block;font:900 46px/1 'Playfair Display',Georgia,serif;color:var(--red)}
-.glance span{font:600 12px Inter,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
-.blk{padding:36px 0;border-bottom:1px solid var(--ink)}
-.sh{display:flex;align-items:center;gap:18px;margin:0 0 24px}
-.sh h2{font:900 clamp(26px,3.4vw,38px) 'Playfair Display',Georgia,serif;margin:0;white-space:nowrap}
-.sh:after{content:"";flex:1;border-top:4px double var(--ink)}
-.cols3{column-count:3;column-gap:44px;column-rule:1px solid var(--soft)}
-.by{break-inside:avoid;padding:11px 0;border-bottom:1px dotted #9a9487}
-.by a{font:700 20px 'Playfair Display',Georgia,serif;text-decoration:none}.by a:hover{color:var(--red)}
-.by span{display:block;font-size:15px;color:var(--mut);font-style:italic}
-.exp{display:grid;grid-template-columns:repeat(3,1fr)}
-.exp article{padding:0 30px;border-left:1px solid var(--soft)}.exp article:first-child{padding-left:0;border:0}
-.exp h3{font:700 22px/1.25 'Playfair Display',Georgia,serif;margin:0 0 8px}.exp p{font-size:16.5px;margin:0}
-.inl{color:var(--red);font-weight:600;text-underline-offset:3px}
-.fel{list-style:none;margin:0;padding:0}
-.fel li{display:grid;grid-template-columns:72px 1fr;gap:12px;padding:18px 0;border-bottom:1px dotted #9a9487}.fel li:last-child{border:0}
-.fel .n{font:900 44px/1 'Playfair Display',Georgia,serif;color:var(--red)}
-.fel .t{font:700 11px Inter,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
-.fel h3{font:700 24px/1.25 'Playfair Display',Georgia,serif;margin:2px 0 4px}.fel h3 a{text-decoration:none}.fel h3 a:hover{color:var(--red)}
-.fel p{margin:0;font-size:16px;color:var(--mut);font-style:italic}.fel .st{margin-top:6px;font-size:16px}
-.fel .st b{font:700 11px Inter,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-right:8px}
-.craft h3{font:700 20px 'Playfair Display',Georgia,serif;margin:0 0 4px}.craft p{margin:0 0 18px;font-size:16.5px;break-inside:avoid}
-.craft div{break-inside:avoid}
-.school{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
-.school>div{padding:0 30px;border-left:1px solid var(--soft)}.school>div:first-child{padding-left:0;border:0}
-.school h3{font:700 11px Inter,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin:0 0 12px}
-.school li{list-style:none;padding:9px 0;border-bottom:1px dotted #9a9487;font-size:16.5px}.school ul{margin:0;padding:0}
-.school li b{display:block;font:700 18px 'Playfair Display',Georgia,serif}
-.school li small{display:block;font:600 11px Inter,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
-.pull{font:700 30px/1.2 'Playfair Display',Georgia,serif;margin:0 0 12px}.pull + p{margin:0;color:var(--mut);font-style:italic}
-.blog{background:var(--ink);color:var(--paper);text-align:center;padding:46px 24px;border-bottom:0;margin-top:0}
-.blog .kick{color:#f0b3ad}
-.blog h2{font:900 clamp(38px,6vw,72px)/1 'Playfair Display',Georgia,serif;margin:0 0 10px}
-.blog .tl2{font:italic 400 clamp(20px,2.6vw,28px) 'Source Serif 4',Georgia,serif;margin:0 0 24px;color:#e8e2d3}
-.blog a.go{display:inline-block;font:700 13px Inter,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:2px solid var(--paper);padding:12px 22px}
-.blog a.go:hover{background:var(--paper);color:var(--ink)}
-.letters{margin-top:40px;border:4px double var(--ink);padding:36px;text-align:center}
-.letters h2{font:900 clamp(28px,4vw,44px) 'Playfair Display',Georgia,serif;margin:0 0 10px}
-.letters p{margin:0 auto 18px;max-width:560px;color:var(--mut)}
-.letters .big{display:inline-block;font:700 clamp(22px,3.4vw,38px) 'Playfair Display',Georgia,serif;color:var(--red);text-underline-offset:6px}
-.row{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 28px;margin-top:20px;font:600 13px Inter,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
-.row a{text-decoration:none;border-bottom:2px solid var(--ink)}.row a:hover{color:var(--red);border-color:var(--red)}
-@media(max-width:820px){.lead,.exp,.school{grid-template-columns:1fr}.cols3{column-count:1}
-.exp article,.school>div{padding:18px 0;border-left:0;border-top:1px solid var(--soft)}.exp article:first-child,.school>div:first-child{border-top:0;padding-top:0}
-.sh h2{white-space:normal}.fel li{grid-template-columns:52px 1fr}.letters{padding:24px 16px}}
-</style>
+<title>Suchak Patel – Independent Journalist</title>
+<script src="./support.js"></script>
 </head>
 <body>
-<div class="page">
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.pg{background:#FAF8F3;color:#15171C;font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6}
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.serif{font-family:Fraunces,Georgia,serif}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--accent);margin:0 0 14px}
+.h2{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:40px;line-height:1.15;margin:0 0 32px}
+.sec{padding-top:84px;padding-bottom:84px;border-top:1px solid #E3DED3}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:600;text-decoration:none;min-height:20px}
+.b1{background:var(--accent);color:#fff}.b1:hover{background:#A9330F}
+.b2{border:1.5px solid #15171C;color:#15171C}.b2:hover{background:#15171C;color:#FAF8F3}
+.nav a{color:#15171C;text-decoration:none;margin-left:28px;font-size:15px;font-weight:500}
+.nav a:hover{color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:#fff;border:1px solid #E3DED3;border-radius:14px;padding:24px}
+.card b{display:block;font-size:18px;margin-bottom:4px}
+.m{color:#4A4F59;font-size:15px;margin:0}
+.stat{font-family:Fraunces,Georgia,serif;font-size:54px;font-weight:700;line-height:1;color:var(--accent)}
+.fel{display:grid;grid-template-columns:100px 1fr;gap:24px;padding:26px 0;border-bottom:1px solid #E3DED3}
+.fel{grid-template-columns:170px 1fr}
+.num{font-family:Fraunces,Georgia,serif;font-size:40px;font-weight:700;line-height:1;color:var(--accent)}
+.tag{display:inline-block;margin-top:10px;border:1.5px solid var(--accent);color:#A9330F;border-radius:999px;padding:4px 14px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.lnk{display:block;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s,box-shadow .15s}
+.lnk:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 8px 22px rgba(21,23,28,.08)}
+.go{display:inline-block;margin-top:12px;font-size:14px;font-weight:600;color:#A9330F}
+.flink{color:inherit;text-decoration:none}
+.flink b{font-size:20px;border-bottom:2px solid transparent}
+.flink:hover b{color:#A9330F;border-bottom-color:#A9330F}
+.flink .go{margin:0 0 0 6px}
+.story{margin:12px 0 0;font-size:15px}
+.story .sl{display:inline-block;margin-right:8px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:#4A4F59}
+.story a,.inl{color:#A9330F;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.story a:hover,.inl:hover{color:#15171C}
+.chip.up{background:#fff;border:1.5px solid var(--accent);color:#15171C}
+.edg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.ecard{background:#fff;border:1px solid #E3DED3;border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.eic{width:52px;height:52px;border-radius:14px;background:#F7E3DB;color:#A9330F;display:flex;align-items:center;justify-content:center}
+.lvl{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#4A4F59}
+.et{font-family:Fraunces,Georgia,serif;font-size:20px;line-height:1.2;font-weight:700;margin:0}
+.pill{align-self:flex-start;background:#F1ECE1;border-radius:999px;padding:4px 12px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#4A4F59}
+.upsc{margin-top:16px;background:#15171C;color:#FAF8F3;border-radius:16px;padding:22px 28px;display:flex;flex-wrap:wrap;gap:22px;align-items:center}
+.upsc .big{font-family:Fraunces,Georgia,serif;font-size:48px;line-height:1;font-weight:700;color:#F2A07F}
+.ctg{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.ct{display:flex;align-items:center;gap:16px;padding:20px 22px;border:1px solid #343944;border-radius:16px;background:#1D2028;color:#FAF8F3;text-decoration:none;transition:border-color .15s,background .15s,transform .15s}
+.ct:hover{border-color:#F2A07F;background:#242833;transform:translateY(-2px)}
+.ic{flex:none;width:48px;height:48px;border-radius:12px;background:#F2A07F;color:#15171C;display:flex;align-items:center;justify-content:center}
+.ct small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#B9B5AB;font-weight:600;margin-bottom:2px}
+.ct .v{display:block;font-size:16px;font-weight:500;overflow-wrap:break-word}.wide{grid-column:1/-1}
+@media(max-width:640px){
+.wrap{padding-left:20px;padding-right:20px}
+.sec{padding-top:52px;padding-bottom:52px}
+.h2{font-size:27px;margin-bottom:22px}
+#education .h2{font-size:24px!important}
+.wrap.grid{grid-template-columns:1fr 1fr!important;gap:26px 16px}
+.stat{font-size:40px}
+.fel{grid-template-columns:1fr;gap:8px;padding:22px 0}
+.fel>div:first-child{display:flex;align-items:center;gap:12px}
+.num{font-size:26px}
+.tag{margin-top:0;padding:3px 12px;font-size:11px}
+.flink b{font-size:18px;line-height:1.3}
+.fel .m{font-size:14px;line-height:1.5;margin:6px 0 0}
+.story{font-size:14px;line-height:1.5;margin-top:10px}
+.story .sl{display:block;margin:0 0 4px}
+.ecard{padding:20px}
+.upsc{padding:20px;gap:14px}
+.upsc .big{font-size:40px}
+.ct{padding:16px}
+}
+.chip{display:inline-block;background:#F1ECE1;border-radius:999px;padding:8px 18px;margin:0 8px 10px 0;font-size:15px;font-weight:500}
+a{color:inherit}
+</style>
+</helmet>
+<div class="pg" style="--accent:{{accent}}">
 
-<div class="strip"><span>Ahmedabad, Gujarat</span><span>Independent journalism &amp; research</span></div>
-<header class="mast"><h1>Suchak Patel</h1><p>Reporting that follows the evidence, from the file to the field.</p></header>
-<nav class="nav"><a href="#bylines">Bylines</a><a href="#field">Field &amp; newsroom</a><a href="#honours">Honours</a><a href="#blog">Blog</a><a href="#craft">Craft</a><a href="#school">Education</a><a href="#contact">Contact</a></nav>
+<div class="wrap" style="display:flex;justify-content:flex-end;align-items:center;padding-top:26px;padding-bottom:26px;flex-wrap:wrap;gap:12px">
+<nav class="nav"><a href="#work">Published</a><a href="#honors">Honors</a><a href="#method">Method</a><a href="#contact">Contact</a></nav>
+</div>
 
-<section class="lead">
-  <div>
-    <p class="kick">Independent investigative journalist &amp; policy researcher</p>
-    <h2>Politics, public policy, climate and governance, reported with records and on the ground.</h2>
-    <p class="body">I am an independent journalist and researcher based in Ahmedabad, Gujarat. My work explores politics, public policy, environment, climate change, development and socio-economic issues. I have experience in journalism, editorial research and investigative reporting, and have written for several national and international publications. I am particularly interested in in-depth reporting that examines governance, public institutions and their impact on people’s lives.</p>
-  </div>
-  <aside class="glance">
-    <div><b>14</b><span>outlets published in</span></div>
-    <div><b>5</b><span>fellowships &amp; awards</span></div>
-    <div><b>2</b><span>documentaries researched</span></div>
-    <div><b>3</b><span>reporting languages: English, Hindi, Gujarati</span></div>
-  </aside>
+<section class="wrap" style="padding-top:72px;padding-bottom:88px">
+<p class="eyebrow">Independent investigative journalist &amp; policy researcher</p>
+<h1 class="serif" style="font-size:clamp(64px,10vw,132px);line-height:1;font-weight:700;margin:0 0 22px;letter-spacing:-.02em">Suchak Patel</h1>
+<p class="serif" style="font-size:clamp(26px,3.4vw,42px);line-height:1.2;font-weight:500;margin:0 0 28px;max-width:900px;color:var(--accent)">Reporting that follows the evidence, from the file to the field.</p>
+<p style="font-size:21px;max-width:780px;margin:0 0 36px;color:#4A4F59">I am an independent journalist and researcher based in Ahmedabad, Gujarat. My work explores politics, public policy, environment, climate change, development and socio-economic issues. I have experience in journalism, editorial research and investigative reporting, and have written for several national and international publications. I am particularly interested in in-depth reporting that examines governance, public institutions and their impact on people&#8217;s lives.</p>
+<a class="btn b1" href="mailto:suchak.writes@gmail.com" style="margin:0 12px 12px 0">Commission a story</a>
+<a class="btn b2" href="#work" style="margin:0 0 12px 0">See where I publish</a>
 </section>
 
-<section class="blk" id="bylines">
-  <div class="sh"><h2>Bylines across newsrooms</h2></div>
-  <div class="cols3">
-    <div class="by"><a href="https://www.theguardian.com/global-development/article/2024/aug/19/televisions-fridges-and-water-pumps-why-solar-power-means-a-brighter-future-for-gujarats-salt-farmers" target="_blank" rel="noopener">The Guardian</a><span>Climate, environment &amp; public accountability</span></div>
-    <div class="by"><a href="https://www.aljazeera.com/author/suchak-patel" target="_blank" rel="noopener">Al Jazeera</a><span>South Asia policy, governance &amp; human rights</span></div>
-    <div class="by"><a href="https://frontline.thehindu.com/profile/author/suchak-patel-27187/" target="_blank" rel="noopener">Frontline</a><span>Political economy &amp; social policy</span></div>
-    <div class="by"><a href="https://www.outlookindia.com/author/suchak-patel" target="_blank" rel="noopener">Outlook</a><span>Governance, infrastructure &amp; public interest</span></div>
-    <div class="by"><a href="https://thewire.in/author/suchak-patel" target="_blank" rel="noopener">The Wire</a><span>Policy analysis, governance &amp; civil liberties</span></div>
-    <div class="by"><a href="https://article-14.com/author/suchak-patel--6715c4d83b92d" target="_blank" rel="noopener">Article-14</a><span>Legal accountability, RTI &amp; state institutions</span></div>
-    <div class="by"><a href="https://www.thequint.com/author/1983583/suchak-patel" target="_blank" rel="noopener">The Quint</a><span>Investigative features &amp; civic reporting</span></div>
-    <div class="by"><a href="https://www.newslaundry.com/author/suchak-patel" target="_blank" rel="noopener">Newslaundry</a><span>Public health, environment &amp; documentaries</span></div>
-    <div class="by"><a href="https://www.isignal.in/governance/how-pensions-fail-the-common-man-937856" target="_blank" rel="noopener">IndiaSpend</a><span>Data journalism, health &amp; development</span></div>
-    <div class="by"><a href="https://www.reporters-collective.in/team-members/suchak-patel" target="_blank" rel="noopener">The Reporters&#x27; Collective</a><span>RTI investigations &amp; corporate governance</span></div>
-    <div class="by"><a href="https://www.downtoearth.org.in/author/suchak-patel" target="_blank" rel="noopener">Down to Earth</a><span>Climate, water &amp; ecological justice</span></div>
-    <div class="by"><a href="https://hindi.carboncopy.info/author/suchakpatel" target="_blank" rel="noopener">Carbon Copy</a><span>Renewable energy &amp; just transition</span></div>
-    <div class="by"><a href="https://behanbox.com/author/suchak-patel/" target="_blank" rel="noopener">BehanBox</a><span>Social equity, rural governance &amp; public health</span></div>
-    <div class="by"><a href="https://themigrationstory.com/post/author/suchak-patel/" target="_blank" rel="noopener">The Migration Story</a><span>Labour rights, mobility &amp; informal economy</span></div>
-  </div>
+<section style="background:#15171C;color:#FAF8F3;padding:56px 0">
+<div class="wrap grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+<div><div class="stat" style="color:#F2A07F">14</div><p style="margin:10px 0 0">outlets published in</p></div>
+<div><div class="stat" style="color:#F2A07F">5</div><p style="margin:10px 0 0">fellowships &amp; awards</p></div>
+<div><div class="stat" style="color:#F2A07F">2</div><p style="margin:10px 0 0">documentaries researched</p></div>
+<div><div class="stat" style="color:#F2A07F">3</div><p style="margin:10px 0 0">reporting languages: English, Hindi, Gujarati</p></div>
+</div>
 </section>
 
-<section class="blk" id="field">
-  <div class="sh"><h2>From prime time to the village well</h2></div>
-  <div class="exp">
-    <article><h3>NDTV India · Editorial Researcher</h3><p>Research and fact-checking for Ravish Kumar's Prime Time and Sanket Upadhyay's Khabro Kee Khabar on governance, public infrastructure and policy.</p></article>
-    <article><h3>Documentary Research · Research Consultant</h3><p>Led research for two documentaries: <a class="inl" href="https://www.newslaundry.com/2022/01/24/arsenic-in-water-brings-death-and-disease-in-up-bihar" rel="noopener" target="_blank"><i>Arsenic in Water is Causing Death</i></a> on groundwater contamination, and <a class="inl" href="https://www.newslaundry.com/2022/11/25/documentary-silica-in-my-breathe" rel="noopener" target="_blank"><i>Silicosis: Silica in Breath</i></a> on occupational lung disease and compensation failures.</p></article>
-    <article><h3><a href="https://www.landconflictwatch.org/researchers/suchak-patel" target="_blank" rel="noopener" style="text-decoration:none">Land Conflict Watch · Researcher</a></h3><p>Documented and verified land and natural-resource conflicts in Gujarat: legal disputes, clearances, displacement and community rights.</p></article>
-  </div>
+
+<section class="wrap sec" id="work" style="border-top:none">
+<p class="eyebrow">Published work</p>
+<h2 class="h2">Bylines across 14 newsrooms.</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+<a class="card lnk" href="https://www.theguardian.com/global-development/article/2024/aug/19/televisions-fridges-and-water-pumps-why-solar-power-means-a-brighter-future-for-gujarats-salt-farmers" target="_blank" rel="noopener"><b>The Guardian</b><p class="m">Climate, environment &amp; public accountability</p><span class="go">Read my work &#8599;</span></a>
+<a class="card lnk" href="https://www.aljazeera.com/author/suchak-patel" target="_blank" rel="noopener"><b>Al Jazeera</b><p class="m">South Asia policy, governance &amp; human rights</p><span class="go">Read my work &#8599;</span></a>
+<a class="card lnk" href="https://frontline.thehindu.com/profile/author/suchak-patel-27187/" target="_blank" rel="noopener"><b>Frontline</b><p class="m">Political economy &amp; social policy</p><span class="go">Read my work &#8599;</span></a>
+<a class="card lnk" href="https://www.outlookindia.com/author/suchak-patel" target="_blank" rel="noopener"><b>Outlook</b><p class="m">Governance, infrastructure &amp; public interest</p><span class="go">Read my work &#8599;</span></a>
+<a class="card lnk" href="https://thewire.in/author/suchak-patel" target="_blank" rel="noopener"><b>The Wire</b><p class="m">Policy analysis, governance &amp; civil liberties</p><span class="go">Read my work &#8599;</span></a>
+<a class="card lnk" href="https://article-14.com/author/suchak-patel--6715c4d83b92d" target="_blank" rel="noopener"><b>Article-14</b><p class="m">Legal accountability, RTI &amp; state institutions</p><span class="go">Read my work &#8599;</span></a>
+<a class="card lnk" href="https://www.thequint.com/author/1983583/suchak-patel" target="_blank" rel="noopener"><b>The Quint</b><p class="m">Investigative features &amp; civic reporting</p><span class="go">Read my work &#8599;</span></a>
+<a class="card lnk" href="https://www.newslaundry.com/author/suchak-patel" target="_blank" rel="noopener"><b>Newslaundry</b><p class="m">Public health, environment &amp; documentaries</p><span class="go">Read my work &#8599;</span></a>
+<a class="card lnk" href="https://www.isignal.in/governance/how-pensions-fail-the-common-man-937856" target="_blank" rel="noopener"><b>IndiaSpend</b><p class="m">Data journalism, health &amp; development</p><span class="go">Read my work &#8599;</span></a>
+<a class="card lnk" href="https://www.reporters-collective.in/team-members/suchak-patel" target="_blank" rel="noopener"><b>The Reporters' Collective</b><p class="m">RTI investigations &amp; corporate governance</p><span class="go">Read my work &#8599;</span></a>
+<a class="card lnk" href="https://www.downtoearth.org.in/author/suchak-patel" target="_blank" rel="noopener"><b>Down to Earth</b><p class="m">Climate, water &amp; ecological justice</p><span class="go">Read my work &#8599;</span></a>
+<a class="card lnk" href="https://hindi.carboncopy.info/author/suchakpatel" target="_blank" rel="noopener"><b>Carbon Copy</b><p class="m">Renewable energy &amp; just transition</p><span class="go">Read my work &#8599;</span></a>
+<a class="card lnk" href="https://behanbox.com/author/suchak-patel/" target="_blank" rel="noopener"><b>BehanBox</b><p class="m">Social equity, rural governance &amp; public health</p><span class="go">Read my work &#8599;</span></a>
+<a class="card lnk" href="https://themigrationstory.com/post/author/suchak-patel/" target="_blank" rel="noopener"><b>The Migration Story</b><p class="m">Labour rights, mobility &amp; informal economy</p><span class="go">Read my work &#8599;</span></a>
+</div>
 </section>
 
-<section class="blk" id="honours">
-  <div class="sh"><h2>Fellowships &amp; awards</h2></div>
-  <ol class="fel">
-    <li><div class="n">01</div><div><div class="t">Fellowship</div><h3><a href="https://earthjournalism.net/what-we-do/project-updates/as-indias-renewable-energy-transition-accelerates-earth-journalism" target="_blank" rel="noopener">Earth Journalism Network Fellowship on Renewable Energy</a></h3><p>Internews&#x27; Earth Journalism Network · Clean energy transition, grid infrastructure, environmental governance</p><div class="st"><b>Story</b><a class="inl" href="https://frontline.thehindu.com/the-nation/agriculture/india-dairy-sector-solar-power-cold-chain/article71519117.ece" target="_blank" rel="noopener">Can solar power help the White Revolution break new ground?</a></div></div></li>
-    <li><div class="n">02</div><div><div class="t">Award</div><h3><a href="https://www.icfj.org/news/journalism-contest-winners-shed-light-under-reported-global-challenge-road-safety" target="_blank" rel="noopener">Road Safety Reporting Award</a></h3><p>International Center for Journalists (ICFJ) · Road infrastructure policy and public health</p><div class="st"><b>Story</b><a class="inl" href="https://www.downtoearth.org.in/governance/no-safe-passage-ahmedabads-sg-road-calls-for-an-urgent-solution-to-ensure-pedestrian-safety" target="_blank" rel="noopener">No safe passage: Ahmedabad’s SG Road calls for an urgent solution to ensure pedestrian safety</a></div></div></li>
-    <li><div class="n">03</div><div><div class="t">Fellowship</div><h3><a href="https://www.reporters-collective.in/newsletters/inaugural-trc-investigative-reporting-fellowship-winners" target="_blank" rel="noopener">Reporter&#x27;s Collective Fellowship</a></h3><p>The Reporters&#x27; Collective · Collaborative investigations, RTI disclosures, institutional accountability</p><div class="st"><b>Story</b><a class="inl" href="https://www.reporters-collective.in/trc/millions-waiting-one-exam-for-the-promised-jobs" target="_blank" rel="noopener">Millions Waiting: One Exam for the Promised Jobs</a></div></div></li>
-    <li><div class="n">04</div><div><div class="t">Fellowship</div><h3><a href="https://www.iitk.ac.in/JTRC/research-fellowship.php" target="_blank" rel="noopener">Just Transition Research Fellowship</a></h3><p>Indian Institute of Technology Kanpur · Socio-economic impacts of decarbonisation and energy policy</p></div></li>
-    <li><div class="n">05</div><div><div class="t">Fellowship</div><h3><a href="https://cenfa.org/announcing-smitu-kothari-fellows-2022-three-month-fellowship/" target="_blank" rel="noopener">Smitu Kothari Fellowship</a></h3><p>Centre for Financial Accountability · Development finance, infrastructure accountability, ecological justice</p><div class="st"><b>Story</b><a class="inl" href="https://www.downtoearth.org.in/economy/black-hole-of-public-finance-unequal-fiscal-burden-on-citizens-86664" target="_blank" rel="noopener">Black hole of public finance: Unequal fiscal burden on citizens</a></div></div></li>
-  </ol>
+<section class="wrap sec">
+<p class="eyebrow">Broadcast, documentary &amp; field research</p>
+<h2 class="h2">From prime time to the village well.</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
+<div class="card"><b>NDTV India · Editorial Researcher</b><p class="m">Research and fact-checking for Ravish Kumar's Prime Time and Sanket Upadhyay's Khabro Kee Khabar on governance, public infrastructure and policy.</p></div>
+<div class="card"><b>Documentary Research · Research Consultant</b><p class="m">Led research for two documentaries: <a class="inl" href="https://www.newslaundry.com/2022/01/24/arsenic-in-water-brings-death-and-disease-in-up-bihar" target="_blank" rel="noopener"><i>Arsenic in Water is Causing Death</i></a> on groundwater contamination, and <a class="inl" href="https://www.newslaundry.com/2022/11/25/documentary-silica-in-my-breathe" target="_blank" rel="noopener"><i>Silicosis: Silica in Breath</i></a> on occupational lung disease and compensation failures.</p></div>
+<a class="card lnk" href="https://www.landconflictwatch.org/researchers/suchak-patel" target="_blank" rel="noopener"><b>Land Conflict Watch · Researcher</b><p class="m">Documented and verified land and natural-resource conflicts in Gujarat: legal disputes, clearances, displacement and community rights.</p><span class="go">See my reports &#8599;</span></a>
+</div>
 </section>
 
-<section class="blk blog" id="blog">
-  <p class="kick">On Medium</p>
-  <h2>Relentless Pen</h2>
-  <p class="tl2">Words that Resist, Ink that Persists.</p>
-  <a class="go" href="https://suchak-writes.medium.com" target="_blank" rel="noopener">Read the blog &#8599;</a>
+<section class="wrap sec" id="honors">
+<p class="eyebrow">Fellowships &amp; awards</p>
+<h2 class="h2">Fellowships &amp; awards.</h2>
+<div class="fel"><div><div class="num">01</div><span class="tag">Fellowship</span></div><div><a class="flink" href="https://earthjournalism.net/what-we-do/project-updates/as-indias-renewable-energy-transition-accelerates-earth-journalism" target="_blank" rel="noopener"><b>Earth Journalism Network Fellowship on Renewable Energy</b><span class="go">&#8599;</span></a><p class="m">Internews' Earth Journalism Network · Clean energy transition, grid infrastructure, environmental governance</p><p class="story"><span class="sl">Story</span><a href="https://frontline.thehindu.com/the-nation/agriculture/india-dairy-sector-solar-power-cold-chain/article71519117.ece" target="_blank" rel="noopener">Can solar power help the White Revolution break new ground? &#8599;</a></p></div></div>
+<div class="fel"><div><div class="num">02</div><span class="tag">Award</span></div><div><a class="flink" href="https://www.icfj.org/news/journalism-contest-winners-shed-light-under-reported-global-challenge-road-safety" target="_blank" rel="noopener"><b>Road Safety Reporting Award</b><span class="go">&#8599;</span></a><p class="m">International Center for Journalists (ICFJ) · Road infrastructure policy and public health</p><p class="story"><span class="sl">Story</span><a href="https://www.downtoearth.org.in/governance/no-safe-passage-ahmedabads-sg-road-calls-for-an-urgent-solution-to-ensure-pedestrian-safety" target="_blank" rel="noopener">No safe passage: Ahmedabad&#8217;s SG Road calls for an urgent solution to ensure pedestrian safety &#8599;</a></p></div></div>
+<div class="fel"><div><div class="num">03</div><span class="tag">Fellowship</span></div><div><a class="flink" href="https://www.reporters-collective.in/newsletters/inaugural-trc-investigative-reporting-fellowship-winners" target="_blank" rel="noopener"><b>Reporter's Collective Fellowship</b><span class="go">&#8599;</span></a><p class="m">The Reporters' Collective · Collaborative investigations, RTI disclosures, institutional accountability</p><p class="story"><span class="sl">Story</span><a href="https://www.reporters-collective.in/trc/millions-waiting-one-exam-for-the-promised-jobs" target="_blank" rel="noopener">Millions Waiting: One Exam for the Promised Jobs &#8599;</a></p></div></div>
+<div class="fel"><div><div class="num">04</div><span class="tag">Fellowship</span></div><div><a class="flink" href="https://www.iitk.ac.in/JTRC/research-fellowship.php" target="_blank" rel="noopener"><b>Just Transition Research Fellowship</b><span class="go">&#8599;</span></a><p class="m">Indian Institute of Technology Kanpur · Socio-economic impacts of decarbonisation and energy policy</p></div></div>
+<div class="fel" style="border-bottom:none"><div><div class="num">05</div><span class="tag">Fellowship</span></div><div><a class="flink" href="https://cenfa.org/announcing-smitu-kothari-fellows-2022-three-month-fellowship/" target="_blank" rel="noopener"><b>Smitu Kothari Fellowship</b><span class="go">&#8599;</span></a><p class="m">Centre for Financial Accountability · Development finance, infrastructure accountability, ecological justice</p><p class="story"><span class="sl">Story</span><a href="https://www.downtoearth.org.in/economy/black-hole-of-public-finance-unequal-fiscal-burden-on-citizens-86664" target="_blank" rel="noopener">Black hole of public finance: Unequal fiscal burden on citizens &#8599;</a></p></div></div>
 </section>
 
-<section class="blk craft" id="craft">
-  <div class="sh"><h2>What I bring to an assignment</h2></div>
-  <div class="cols3">
-    <div><h3>Investigative journalism</h3><p>Source development, document authentication, field verification, narrative structure.</p></div>
-    <div><h3>RTI &amp; data journalism</h3><p>Targeted RTI applications and official datasets structured for analysis.</p></div>
-    <div><h3>Policy analysis</h3><p>Critical reading of legislation, notifications, budgets and audit reports.</p></div>
-    <div><h3>Governance reporting</h3><p>Administrative accountability, welfare delivery and institutional performance.</p></div>
-    <div><h3>Climate reporting</h3><p>Renewable transition, groundwater toxicity, industrial pollution and land use.</p></div>
-  </div>
+<section class="wrap sec" id="method">
+<p class="eyebrow">Method &amp; beats</p>
+<h2 class="h2">What I bring to an assignment.</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+<div class="card"><b>Investigative journalism</b><p class="m">Source development, document authentication, field verification, narrative structure.</p></div>
+<div class="card"><b>RTI &amp; data journalism</b><p class="m">Targeted RTI applications and official datasets structured for analysis.</p></div>
+<div class="card"><b>Policy analysis</b><p class="m">Critical reading of legislation, notifications, budgets and audit reports.</p></div>
+<div class="card"><b>Governance reporting</b><p class="m">Administrative accountability, welfare delivery and institutional performance.</p></div>
+<div class="card"><b>Climate reporting</b><p class="m">Renewable transition, groundwater toxicity, industrial pollution and land use.</p></div>
+</div>
 </section>
 
-<section class="blk" id="school">
-  <div class="sh"><h2>Education &amp; training</h2></div>
-  <div class="school">
-    <div><h3>Degrees</h3><ul>
-      <li><small>Master of Engineering</small><b>Transportation Engineering</b></li>
-      <li><small>PG Diploma</small><b>Rail Transport &amp; Management</b></li>
-      <li><small>Bachelor of Engineering</small><b>Civil Engineering</b></li>
-    </ul></div>
-    <div><h3>Civil services</h3><p class="pull">Appeared in UPSC Civil Services Mains six times</p><p>Optional subject: Political Science &amp; International Relations</p></div>
-    <div><h3>Training</h3><ul>
-      <li><small>Workshop</small><b>Covering Marine Pollution</b>Earth Journalism Network Media Workshop</li>
-      <li><small>Certification</small><b>Reuters Digital Journalism Certification</b>Meta Journalism Project &amp; Reuters</li>
-      <li><small>Certification</small><b>Verifying Climate Claims</b>AFP &amp; Google News Initiative</li>
-    </ul></div>
-  </div>
+<section class="wrap sec" id="education">
+<p class="eyebrow">Education &amp; training</p>
+<h2 class="h2" style="font-size:30px;line-height:1.2">Trained as an engineer, sharpened as a reporter.</h2>
+<div class="edg">
+<div class="ecard"><span class="eic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></svg></span><span class="lvl">Master of Engineering</span><p class="et">Transportation Engineering</p></div>
+<div class="ecard"><span class="eic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M8 21l2-4M16 21l-2-4"/><circle cx="9" cy="14" r=".8"/><circle cx="15" cy="14" r=".8"/></svg></span><span class="lvl">PG Diploma</span><p class="et">Rail Transport &amp; Management</p></div>
+<div class="ecard"><span class="eic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M5 20V9l7-5 7 5v11M9 20v-6h6v6"/></svg></span><span class="lvl">Bachelor of Engineering</span><p class="et">Civil Engineering</p></div>
+</div>
+<div class="upsc">
+<div class="big">6&times;</div>
+<div style="flex:1 1 320px">
+<p class="eyebrow" style="color:#F2A07F;margin-bottom:6px;font-size:12px">Civil services</p>
+<p class="et" style="font-family:Inter,system-ui,sans-serif;font-size:18px;font-weight:600;margin:0 0 4px">Appeared in UPSC Civil Services Mains six times</p>
+<p style="margin:0;color:#D9D6CE;font-size:15px">Optional subject: Political Science &amp; International Relations</p>
+</div>
+</div>
+<p class="eyebrow" style="margin:56px 0 18px">Training</p>
+<div class="edg" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+<div class="ecard"><span class="eic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9c2-3 4-3 6 0s4 3 6 0 4-3 6 0"/><path d="M2 16c2-3 4-3 6 0s4 3 6 0 4-3 6 0"/></svg></span><span class="pill">Workshop</span><p class="et" style="font-family:Inter,system-ui,sans-serif;font-size:17px;font-weight:600;line-height:1.35">Covering Marine Pollution</p><p class="m">Earth Journalism Network Media Workshop</p></div>
+<div class="ecard"><span class="eic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 9h8M8 13h5M9 21l3-3 3 3"/></svg></span><span class="pill">Certification</span><p class="et" style="font-family:Inter,system-ui,sans-serif;font-size:17px;font-weight:600;line-height:1.35">Reuters Digital Journalism Certification</p><p class="m">Meta Journalism Project &amp; Reuters</p></div>
+<div class="ecard"><span class="eic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5M8 11l2 2 4-4"/></svg></span><span class="pill">Certification</span><p class="et" style="font-family:Inter,system-ui,sans-serif;font-size:17px;font-weight:600;line-height:1.35">Verifying Climate Claims</p><p class="m">AFP &amp; Google News Initiative</p></div>
+</div>
 </section>
 
-<section class="letters" id="contact">
-  <p class="kick">Contact me</p>
-  <h2>Write to me</h2>
-  <p>For story ideas, assignments, collaborations or any professional enquiries, feel free to get in touch.</p>
-  <a class="big" href="mailto:suchak.writes@gmail.com">suchak.writes@gmail.com</a>
-  <div class="row">
-    <a href="tel:+919723768477">+91 97237 68477</a>
-    <a href="https://x.com/suchak" target="_blank" rel="noopener">X @suchak</a>
-    <a href="https://suchak-writes.medium.com" target="_blank" rel="noopener">Relentless Pen on Medium</a>
-  </div>
+<section id="contact" style="background:#15171C;color:#FAF8F3;padding:96px 0">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+<div style="flex:1 1 380px">
+<p class="eyebrow" style="color:#F2A07F">Contact me</p>
+<h2 class="h2" style="max-width:560px;font-size:46px;margin-bottom:20px">Let&#8217;s turn your story idea into evidence-backed reporting.</h2>
+<p style="font-size:19px;max-width:520px;margin:0 0 32px;color:#D9D6CE">For story ideas, assignments, collaborations or any professional enquiries, feel free to get in touch.</p>
+<a class="btn b1" href="mailto:suchak.writes@gmail.com" style="background:#F2A07F;color:#15171C">Get in touch</a>
+</div>
+<div class="ctg" style="flex:1.2 1 420px">
+<a class="ct wide" href="mailto:suchak.writes@gmail.com"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><small>Email</small><span class="v">suchak.writes@gmail.com</span></span></a>
+<a class="ct" href="tel:+919723768477"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></span><span><small>Phone</small><span class="v">+91 97237 68477</span></span></a>
+<a class="ct" href="https://x.com/suchak" target="_blank" rel="noopener"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg></span><span><small>X (Twitter)</small><span class="v">@suchak</span></span></a>
+<a class="ct wide" href="https://suchak-writes.medium.com" target="_blank" rel="noopener"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h4l4 8 4-8h4v14h-3V9l-3.5 7h-3L7 9v10H4z"/></svg></span><span><small>Medium</small><span class="v">suchak-writes.medium.com</span></span></a>
+</div>
+</div>
 </section>
 
 </div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#C0391B"},"$preview":{"width":1360,"height":2700}}'>
+class Component extends DCLogic {
+renderVals() {
+return { accent: this.props.accent ?? '#C0391B' };
+}
+}
+</script>
 </body>
 </html>
